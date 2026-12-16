@@ -228,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0020-valid-parentheses/) | Easy |
+| [0155-min-stack](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0155-min-stack/) | Medium |
 | [0735-asteroid-collision](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0735-asteroid-collision/) | Medium |
 | [0856-score-of-parentheses](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
@@ -551,4 +552,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [1992-find-all-groups-of-farmland](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0155-min-stack](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0155-min-stack/) | Medium |
 <!---LeetCode Topics End-->
