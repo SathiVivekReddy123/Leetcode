@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1706-where-will-the-ball-fall](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1706-where-will-the-ball-fall/) | Medium |
 | [1720-decode-xored-array](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1720-decode-xored-array/) | Easy |
 | [1764-form-array-by-concatenating-subarrays-of-another-array](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1764-form-array-by-concatenating-subarrays-of-another-array/) | Medium |
+| [1765-map-of-highest-peak](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1765-map-of-highest-peak/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/SathiVivekReddy123/Leetcode/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1706-where-will-the-ball-fall](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1706-where-will-the-ball-fall/) | Medium |
+| [1765-map-of-highest-peak](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1765-map-of-highest-peak/) | Medium |
 | [1861-rotating-the-box](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1861-rotating-the-box/) | Medium |
 | [1914-cyclically-rotating-a-grid](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1914-cyclically-rotating-a-grid/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -558,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0841-keys-and-rooms](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0841-keys-and-rooms/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1765-map-of-highest-peak](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1765-map-of-highest-peak/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Design
 | Problem Name | Difficulty |
