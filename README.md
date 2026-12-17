@@ -534,6 +534,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0079-word-search/) | Medium |
+| [0841-keys-and-rooms](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0841-keys-and-rooms/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
@@ -551,9 +552,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0841-keys-and-rooms](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0841-keys-and-rooms/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0155-min-stack](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0155-min-stack/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0841-keys-and-rooms](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0841-keys-and-rooms/) | Medium |
 <!---LeetCode Topics End-->
