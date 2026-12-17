@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0260-single-number-iii/) | Medium |
 | [0268-missing-number](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0268-missing-number/) | Easy |
 | [0289-game-of-life](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0289-game-of-life/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0475-heaters](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0475-heaters/) | Medium |
 | [0498-diagonal-traverse](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0498-diagonal-traverse/) | Medium |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0524-longest-word-in-dictionary-through-deleting/) | Medium |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0079-word-search](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0079-word-search/) | Medium |
 | [0289-game-of-life](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0289-game-of-life/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0498-diagonal-traverse](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0498-diagonal-traverse/) | Medium |
 | [0867-transpose-matrix](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [1260-shift-2d-grid](https://github.com/SathiVivekReddy123/Leetcode/tree/master/1260-shift-2d-grid) |
@@ -433,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0022-generate-parentheses/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0338-counting-bits](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0338-counting-bits/) | Easy |
 | [0838-push-dominoes](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0838-push-dominoes/) | Medium |
 ## String Matching
@@ -539,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0079-word-search](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0079-word-search/) | Medium |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0841-keys-and-rooms](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0841-keys-and-rooms/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -558,6 +562,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0841-keys-and-rooms](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0841-keys-and-rooms/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1765-map-of-highest-peak](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1765-map-of-highest-peak/) | Medium |
@@ -569,9 +574,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0841-keys-and-rooms](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0841-keys-and-rooms/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1267-count-servers-that-communicate](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1267-count-servers-that-communicate/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0329-longest-increasing-path-in-a-matrix](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 <!---LeetCode Topics End-->
