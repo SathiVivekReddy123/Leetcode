@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3876-construct-uniform-parity-array-ii](https://github.com/SathiVivekReddy123/Leetcode/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/SathiVivekReddy123/Leetcode/tree/main/3896-minimum-operations-to-transform-array-into-alternating-prime/) | Medium |
 | [3904-smallest-stable-index-ii](https://github.com/SathiVivekReddy123/Leetcode/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/SathiVivekReddy123/Leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -347,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3355-zero-array-transformation-i](https://github.com/SathiVivekReddy123/Leetcode/tree/main/3355-zero-array-transformation-i/) | Medium |
 | [3356-zero-array-transformation-ii](https://github.com/SathiVivekReddy123/Leetcode/tree/main/3356-zero-array-transformation-ii/) | Medium |
 | [3904-smallest-stable-index-ii](https://github.com/SathiVivekReddy123/Leetcode/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/SathiVivekReddy123/Leetcode/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
