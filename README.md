@@ -601,6 +601,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0841-keys-and-rooms](https://github.com/SathiVivekReddy123/Leetcode/tree/main/0841-keys-and-rooms/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/SathiVivekReddy123/Leetcode/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/SathiVivekReddy123/Leetcode/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
